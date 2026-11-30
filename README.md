@@ -61,10 +61,10 @@ Implementation of multiple rendering techniques in C++, using Vulkan API. All te
 * Vulkan
 * GLFW
 * GLM
-* ImGUI
+* [ImGUI](https://github.com/ocornut/imgui)
 
 ## Requirements
-* Vulkan SDK
+* [Vulkan SDK](https://vulkan.org/tools#download-these-essential-development-tools)
 * CMake
 
 ## Usage
