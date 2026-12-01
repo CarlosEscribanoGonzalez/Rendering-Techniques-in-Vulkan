@@ -3,7 +3,7 @@
 * **Context:** Master's Degree Project
 
 ## Overview
-Implementation of multiple rendering techniques in C++, using Vulkan API. All techniques have been implemented on a deferred pipeline.
+Implementation of multiple rendering techniques in C++, using **Vulkan API**. All techniques have been implemented on a deferred pipeline.
 
 ## Features
 ### Ambient Occlusion
