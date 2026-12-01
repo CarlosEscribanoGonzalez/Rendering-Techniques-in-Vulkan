@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: May 20, 2026
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
 
 ## Overview
 Implementation of multiple rendering techniques in C++, using **Vulkan API**. All techniques have been implemented on a deferred pipeline.
