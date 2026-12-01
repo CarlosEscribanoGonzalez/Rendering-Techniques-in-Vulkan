@@ -71,3 +71,6 @@ Implementation of multiple rendering techniques in C++, using **Vulkan API**. Al
 - Execute `gen_prj.cmd`
 - Open `RenderingTechniques.sln` in Visual Studio 2022 or later (found in the `build` folder)
 - The selected scene is configured as a command-line argument
+
+## Disclaimer
+This project is not a rendering engine written from scratch. The base code was provided by the professor, and all the techniques listed above were developed on top of it.
